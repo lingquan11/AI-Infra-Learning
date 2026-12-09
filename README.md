@@ -9,14 +9,14 @@ From CUDA kernels to an LLM inference engine on a single RTX 5060 Ti: hand-writt
 ```
 当前战役 C1 CUDA SGEMM 阶梯优化 · 截止 2027-01-10
   阅读 ███████░░░░░░░░░░░░░  35%  2/6 项完成 · 已用 5h / 计划 8.5h
-  编程 ░░░░░░░░░░░░░░░░░░░░   0%  0/6 项完成 · 已用 0h / 计划 26.5h
+  编程 ██░░░░░░░░░░░░░░░░░░   9%  1/6 项完成 · 已用 2h / 计划 26.5h
   动手 █████░░░░░░░░░░░░░░░  27%  1/4 项完成 · 已用 1h / 计划 5.5h
 整条路线 C0 → C5
   ░░░░░░░░░░░░░░░░░░░░   0%  0/6 个战役完成
 当前阅读 无。C1-R01、R02 已读完（2026-12-08）；按约终面前的安排，下一篇是 C1-R05 第 1–3 节，R03、R04 约完终面后再读
-当前编程任务 C1-P01 第一个 CUDA 程序（进行中）
+当前编程任务 C1-P02 校验与计时框架（依赖 C1-H02；任务卡下次开始时起草）
 当前动手任务 C1-H02 SGEMM 工程骨架
-最近学习 2026-12-08
+最近学习 2026-12-09
 ```
 <!-- progress:end -->
 
@@ -33,7 +33,8 @@ From CUDA kernels to an LLM inference engine on a single RTX 5060 Ti: hand-writt
 
 ## 学习成果
 <!-- results:start -->
-暂无成果：C1 CUDA SGEMM 从 2026-12-07 开始，第一个任务通过后这里换成结论表。
+| # | 做了什么 | 结论 | 目录 |
+|---|---|---|---|
+| 01 | 读出 RTX 5060 Laptop 的硬件参数，手算理论峰值（C1-P01） | FP32 峰值 9.68–16.62 TFLOPS（官方 Boost 1455–2497 MHz）；显存带宽 384 GB/s，与官方一致 | [hw/rtx5060-laptop.md](results/hw/rtx5060-laptop.md) |
 <!-- results:end -->
-
 相关仓库：[cpp-matmul-performance](https://github.com/lingquan11/cpp-matmul-performance)（前置 C0：CPU 矩阵乘法）· [IC-Design-Learning](https://github.com/lingquan11/IC-Design-Learning)（数字 IC 路线） · 工作流：[learning-workflow](https://github.com/lingquan11/learning-workflow)（三个仓库共用的规则、提示词和进度脚本）

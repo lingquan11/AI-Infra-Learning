@@ -22,7 +22,7 @@
 ## 编程（GPT 带写，只看机器验收；状态：未开始 / 进行中 / 通过）
 | ID | 任务 | 计划用时 | 验收要点（展开任务卡时不得弱于此） | 先读 | 依赖动手 | 状态 |
 |---|---|---:|---|---|---|---|
-| C1-P01 | 第一个 CUDA 程序：device-info + vector add | 2.5h | 见 [p01-first-kernel.md](p01-first-kernel.md) | C1-R01、R02 | C1-H01 | 进行中 |
+| C1-P01 | 第一个 CUDA 程序：device-info + vector add | 2.5h | 见 [p01-first-kernel.md](p01-first-kernel.md) | C1-R01、R02 | C1-H01 | 通过 |
 | C1-P02 | 校验与计时框架 | 3h | cuBLAS 在 4096³ 下输出 GFLOPS；**故意写错的 kernel 能被判为 FAIL**；`[ai]` 可写样板，我能逐行解释 cuBLAS 行主序调用、误差判据和计时代码 | C1-R05 | C1-H02 | 未开始 |
 | C1-P03 | v1 Naive + v2 全局内存合并访问 | 5h | 两版在三个规模下通过校验；4096 下的 GFLOPS 与占 cuBLAS 百分比写入 CSV | C1-R03、R05 | C1-H02 | 未开始 |
 | C1-P04 | v3 共享内存分块 | 5h | 通过校验；4096 下比 v2 快（如果没有，在 C1-H03 中用 ncu 说明） | C1-R05 | C1-H02 | 未开始 |

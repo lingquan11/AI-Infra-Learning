@@ -8,8 +8,8 @@
 - 下一步：开始读时对 Muse 说"在读 C1-R05"
 
 ## 编程（GPT 维护）
-- 当前编程任务：C1-P01 第一个 CUDA 程序（进行中）→ [p01-first-kernel.md](campaigns/c1-cuda-sgemm/p01-first-kernel.md)
-- 上次停在哪：第 1–3 步做完（device-info、vector add 两个规模 PASS、错误注入 FAIL）；下一步是第 4 步，手算理论 FP32 峰值和显存带宽
+- 当前编程任务：C1-P02 校验与计时框架（依赖 C1-H02；任务卡下次开始时起草）
+- 上次停在哪：C1-P01 通过（2026-12-09）；下一步：先做 C1-H02 工程骨架，再起草 C1-P02 任务卡
 - 卡点：—
 
 ## 动手（Muse 维护）
