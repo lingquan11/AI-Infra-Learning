@@ -14,7 +14,7 @@ From CUDA kernels to an LLM inference engine on a single RTX 5060 Ti: hand-writt
 整条路线 C0 → C5
   ░░░░░░░░░░░░░░░░░░░░   0%  0/6 个战役完成
 当前阅读 无。C1-R01、R02 已读完（2026-12-08）；按约终面前的安排，下一篇是 C1-R05 第 1–3 节，R03、R04 约完终面后再读
-当前编程任务 C1-P01 第一个 CUDA 程序（依赖 C1-H01）
+当前编程任务 C1-P01 第一个 CUDA 程序（进行中）
 当前动手任务 C1-H02 SGEMM 工程骨架
 最近学习 2026-12-08
 ```
