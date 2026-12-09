@@ -32,7 +32,7 @@
 ## 动手（Muse 负责，只看机器验收；状态：未开始 / 进行中 / 完成）
 | ID | 任务 | 计划用时 | 验收要点 | 先读 | 状态 |
 |---|---|---:|---|---|---|
-| C1-H01 | 环境：WSL2 + CUDA Toolkit + ncu | 1.5h | 见 [h01-cuda-wsl.md](h01-cuda-wsl.md) | — | 未开始 |
+| C1-H01 | 环境：WSL2 + CUDA Toolkit + ncu | 1.5h | 见 [h01-cuda-wsl.md](h01-cuda-wsl.md) | — | 进行中 |
 | C1-H02 | SGEMM 工程骨架 | 1h | 见 [h02-sgemm-skeleton.md](h02-sgemm-skeleton.md) | — | 未开始 |
 | C1-H03 | 测量与剖析 | 2h | v1–v5 与 cuBLAS 的 GFLOPS 表（CSV + 图）；`ncu --set full` 采集 v1、v3、v5，报告或截图入库；`[me]` 由我写 3–5 句解读（指标含义查阅 [Nsight Compute Profiling Guide](https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html)）（Compute / Memory SOL 与 stall reasons 的变化） | C1-R03、R06 | 未开始 |
 | C1-H04 | 收尾 | 1h | `results/sgemm/README.md` ≤ 30 行（阶梯表、图、边界）；打 tag `c1-v1.0`；ROADMAP 中 C1 改为完成 | — | 未开始 |
