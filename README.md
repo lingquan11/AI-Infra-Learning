@@ -1,8 +1,8 @@
 # AI-Infra-Learning
 
-From CUDA kernels to an LLM inference engine on a single RTX 5060 Ti: hand-written, profiled, reproducible.
+From CUDA kernels to an LLM inference engine on a single RTX 5060 Laptop GPU: hand-written, profiled, reproducible.
 
-在一张 RTX 5060 Ti 上，从 CUDA 算子一路做到 LLM 推理引擎：每一步都由我手写实现，用 profiler 验收，可以一键复现。
+在一张 RTX 5060 Laptop GPU 上，从 CUDA 算子一路做到 LLM 推理引擎：每一步都由我手写实现，用 profiler 验收，可以一键复现。
 
 ## 学习进度
 <!-- progress:start -->
