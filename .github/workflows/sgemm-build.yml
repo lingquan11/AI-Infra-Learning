@@ -1,0 +1,20 @@
+name: sgemm-build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    # CUDA 12.9 nvcc: the oldest line that knows sm_120 (Blackwell).
+    # CI runners have no GPU: this job compiles only, never runs the binary.
+    container: nvidia/cuda:12.9.1-devel-ubuntu24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CMake and host compiler
+        run: apt-get update && apt-get install -y --no-install-recommends cmake g++
+      - name: Configure
+        run: cmake -S results/sgemm -B results/sgemm/build -DCMAKE_BUILD_TYPE=Release
+      - name: Build (compile only)
+        run: cmake --build results/sgemm/build -j
