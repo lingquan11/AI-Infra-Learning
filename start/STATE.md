@@ -13,6 +13,6 @@
 - 卡点：—
 
 ## 动手（Muse 维护）
-- 当前动手任务：C1-H01 收尾（进行中：版本输出与 ncu 已验收，验收第 3 条 Codex 在 WSL 仓库运行命令待验证；之后是 C1-H02）→ [h01-cuda-wsl.md](campaigns/c1-cuda-sgemm/h01-cuda-wsl.md)
+- 当前动手任务：C1-H02 SGEMM 工程骨架 → [h02-sgemm-skeleton.md](campaigns/c1-cuda-sgemm/h02-sgemm-skeleton.md)
 - 环境：WSL2 Ubuntu 26.04.1；CUDA 13.5（nvcc V13.5.37）、ncu 2026.4.0（能采到指标）、cmake 4.2.3、g++ 15.2.0；Windows 驱动 621.24（详见 `results/hw/environment.md`）
 - 显卡：RTX 5060 Laptop GPU（笔记本版，不是 5060 Ti），显存实测 8 GB（nvidia-smi 8151 MiB；影响 C3、C4 的规模上限）
