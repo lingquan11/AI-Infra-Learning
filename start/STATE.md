@@ -4,8 +4,8 @@
 - 战役：C1 CUDA SGEMM 阶梯优化（2026-12-07 → 2027-01-10）→ [campaign.md](campaigns/c1-cuda-sgemm/campaign.md)
 
 ## 阅读（Muse 记录）
-- 当前阅读：C1-R01 AIInfraGuide GPU 基础知识（可以现在就开始读）
-- 下一步：读完对 Muse 说"读完 C1-R01"
+- 当前阅读：无。C1-R01、R02 已读完（2026-12-08）；按约终面前的安排，下一篇是 C1-R05 第 1–3 节，R03、R04 约完终面后再读
+- 下一步：开始读时对 Muse 说"在读 C1-R05"
 
 ## 编程（GPT 维护）
 - 当前编程任务：C1-P01 第一个 CUDA 程序（依赖 C1-H01）→ [p01-first-kernel.md](campaigns/c1-cuda-sgemm/p01-first-kernel.md)
