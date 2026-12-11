@@ -15,16 +15,16 @@ On a single RTX 5060 Ti, from CUDA kernels all the way to an LLM inference engin
 ## Learning Progress
 <!-- progress:start -->
 ```
-当前战役 C1 CUDA SGEMM 阶梯优化 · 截止 2027-01-10
-  阅读 ░░░░░░░░░░░░░░░░░░░░   0%  0/6 项完成 · 已用 0h / 计划 8.5h
-  编程 ░░░░░░░░░░░░░░░░░░░░   0%  0/6 项完成 · 已用 0h / 计划 26.5h
-  动手 ░░░░░░░░░░░░░░░░░░░░   0%  0/4 项完成 · 已用 0h / 计划 5.5h
-整条路线 C0 → C5
-  ░░░░░░░░░░░░░░░░░░░░   0%  0/6 个战役完成
-当前阅读 C1-R01 AIInfraGuide GPU 基础知识（可以现在就开始读）
-当前编程任务 C1-P01 第一个 CUDA 程序（依赖 C1-H01）
-当前动手任务 C1-H01 WSL2 + CUDA + ncu（可以提前做）
-最近学习 2026-11-25
+Current Campaign C1 CUDA SGEMM Ladder Optimization · deadline 2027-01-10
+  Reading ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · used 0h / planned 8.5h
+  Coding ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · used 0h / planned 26.5h
+  Hands-on ░░░░░░░░░░░░░░░░░░░░   0%  0/4 items done · used 0h / planned 5.5h
+Full Route C0 → C5
+  ░░░░░░░░░░░░░░░░░░░░   0%  0/6 campaigns done
+Current Reading C1-R01 AIInfraGuide GPU fundamentals (can start now)
+Current Coding Task C1-P01 first CUDA program (depends on C1-H01)
+Current Hands-on Task C1-H01 WSL2 + CUDA + ncu (can be done ahead)
+Last Studied 2026-11-25
 ```
 <!-- progress:end -->
 
