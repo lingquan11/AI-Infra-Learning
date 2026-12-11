@@ -1,5 +1,7 @@
 [English](#english) | [中文](#中文)
 
+![CUDA](https://img.shields.io/badge/CUDA-111111?style=flat-square) ![License: MIT](https://img.shields.io/badge/License:_MIT-555555?style=flat-square)
+
 ---
 
 ## English
