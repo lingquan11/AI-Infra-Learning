@@ -1,8 +1,56 @@
+[English](#english) | [中文](#中文)
+
+![CUDA](https://img.shields.io/badge/CUDA-111111?style=flat-square) ![License: MIT](https://img.shields.io/badge/License:_MIT-555555?style=flat-square)
+
+---
+
+## English
+
 # AI-Infra-Learning
 
-From CUDA kernels to an LLM inference engine on a single RTX 5060 Ti: hand-written, profiled, reproducible.
+From CUDA kernels to an LLM inference engine on a single RTX 5060 Laptop GPU: every kernel written from scratch, profiled with Nsight, and reproducible with a single command.
 
-在一张 RTX 5060 Ti 上，从 CUDA 算子一路做到 LLM 推理引擎：每一步都由我手写实现，用 profiler 验收，可以一键复现。
+## Learning Progress
+<!-- progress:start -->
+```
+Current Campaign: C1 Step-by-Step CUDA SGEMM Optimization · deadline 2027-01-10
+  Reading  ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · 0h logged / 8.5h planned
+  Coding   ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · 0h logged / 26.5h planned
+  Hands-on ░░░░░░░░░░░░░░░░░░░░   0%  0/4 items done · 0h logged / 5.5h planned
+Full Route: C0 → C5
+  ░░░░░░░░░░░░░░░░░░░░   0%  0/6 campaigns done
+Current Reading: C1-R01 AIInfraGuide GPU Fundamentals (ready to start)
+Current Coding Task: C1-P01 First CUDA program (depends on C1-H01)
+Current Hands-on Task: C1-H01 WSL2 + CUDA + ncu (can start early)
+Last Studied: 2026-11-25
+```
+<!-- progress:end -->
+
+## How I Study
+| Goal | Workflow |
+|---|---|
+| Study theory (core track) + exercises (optional) | Read the current AIInfraGuide chapter on my own without AI chat (see the [reading table](start/campaigns/c1-cuda-sgemm/campaign.md)); solve the matching problems on LeetGPU; tell Muse `"读完 <R id>"` (finished reading) or `"做完 <S id>"` (finished exercise) |
+| Write `[me]` code | Tell GPT `"开始写代码"` (`"start coding"`) … `"结束"` (`"end"`) |
+| Set up tools or run benchmarks | Tell Muse `"准备环境"` (`"prepare the environment"`) or `"做 C1-H01"` (`"do C1-H01"`) |
+| View the full roadmap | [ROADMAP](start/ROADMAP.md): C1 CUDA → C2 Triton → C3 FlashAttention-2 → C4 inference engine → C5 distributed training |
+
+## Study Log
+[journey/](journey/README.md): milestone timeline, coding log (GPT), hands-on and reading logs (Muse), and my own notes.
+
+## Results
+<!-- results:start -->
+No benchmark results yet. Campaign C1 (CUDA SGEMM) starts on 2026-12-07; verified numbers will appear here once the first task passes.
+<!-- results:end -->
+
+Related repositories: [cpp-matmul-performance](https://github.com/lingquan11/cpp-matmul-performance) (prerequisite C0: CPU matrix multiplication) · [IC-Design-Learning](https://github.com/lingquan11/IC-Design-Learning) (digital IC track) · Workflow: [learning-workflow](https://github.com/lingquan11/learning-workflow) (shared rules, prompts, and progress checker)
+
+---
+
+## 中文
+
+# AI-Infra-Learning
+
+在一张 RTX 5060 Laptop GPU 上，从 CUDA 算子一路做到 LLM 推理引擎：每一步都由我手写实现，用 profiler 验收，可以一键复现。
 
 ## 学习进度
 <!-- progress:start -->
